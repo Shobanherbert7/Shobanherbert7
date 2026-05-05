@@ -1,6 +1,5 @@
 # 💫 About Me:
-B.TECH AI & DS in SIMATS School of Engineering  Data Analyst Intern at TANSAM<br>
-
+<h1 align="center">Hey, I'm Shoban Herbert 👋 </h1>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__ben.in) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shoban-herbert-71253021a/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@herbertshoban) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ShobanH92265) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:herbertshoban@gmail.com) 
